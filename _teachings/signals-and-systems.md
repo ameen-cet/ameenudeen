@@ -4,7 +4,7 @@ title: Signals and Systems
 description: A fourth-semester core course (PCECT402) on continuous- and discrete-time signals and systems — LTI systems and convolution, Fourier series and transforms, Laplace and Z transforms, sampling, and transform-domain analysis of LTI systems.
 instructor: Ameenudeen P E
 year: 2027
-term: Semester 4
+term: January - April
 location: Department of ECE, College of Engineering Trivandrum
 time: As per class timetable
 course_id: signals-and-systems
