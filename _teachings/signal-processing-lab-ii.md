@@ -3,8 +3,8 @@ layout: course
 title: Signal Processing Lab II
 description: A second-semester M.Tech specialization laboratory (222LEC001) for the Signal Processing, Communication Engineering and Signal Processing, and Signal Processing and Embedded Systems streams — simulation-based experiments in speech, image, deep learning, and communication systems.
 instructor: Ameenudeen P E
-year: 2026
-term: July - November
+year: 2027
+term: January - April
 location: Department of ECE, College of Engineering Trivandrum
 time: As per class timetable
 course_id: signal-processing-lab-ii

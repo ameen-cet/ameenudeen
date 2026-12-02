@@ -4,7 +4,7 @@ title: Engineering Entrepreneurship and IPR
 description: A second-semester course (UCEST206), common to all B.Tech branches, on ideation, innovation and entrepreneurship, intellectual property rights, customer and competitor analysis, business plan preparation, and prototype development with stakeholder engagement.
 instructor: Ameenudeen P E
 year: 2027
-term: Semester 2
+term: January - April
 location: Department of ECE, College of Engineering Trivandrum
 time: As per class timetable
 course_id: engineering-entrepreneurship-ipr

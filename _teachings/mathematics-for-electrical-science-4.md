@@ -4,7 +4,7 @@ title: Mathematics for Electrical Science – 4
 description: A fourth-semester course (GBMAT401) on probability, statistics and random processes — discrete and continuous random variables, confidence intervals and hypothesis testing, and the random processes used in communication engineering.
 instructor: Ameenudeen P E
 year: 2027
-term: Semester 4
+term: January - April
 location: Department of ECE, College of Engineering Trivandrum
 time: As per class timetable
 course_id: mathematics-for-electrical-science-4
