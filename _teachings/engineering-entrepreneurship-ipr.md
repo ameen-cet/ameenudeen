@@ -42,90 +42,78 @@ Engineering Entrepreneurship and IPR (UCEST206) is a second-semester course comm
 
 ## Syllabus
 
-**Module 1 — Ideation, Innovation, Entrepreneurship and IPR (9 hours)**
+**Module 1 — Ideation, Innovation, Entrepreneurship and IPR (6 hours)**
 
 - _Introduction to ideation, innovation and entrepreneurship_ — what is ideation, understanding innovation, frameworks for innovation, the entrepreneurial mindset, starting a business (types, formation, statutory compliances), resources for aspiring entrepreneurs.
 - _Introduction to Intellectual Property Rights (IPR)_ — types of IPR (patents, trademarks, copyrights, trade secrets), strategies for protecting intellectual property based on the type of innovation, role of IPR in securing funding and competitive advantage.
 - _Importance of building a strong team_ — identifying roles, skill sets, team dynamics.
 
-**Module 2 — Problem Identification, Customers and Competitors (9 hours)**
+**Module 2 — Problem Identification, Customers and Competitors (6 hours)**
 
 - _Identifying pain points and the problem statement_ — idea generation techniques, developing and refining ideas, strategies for bringing an innovation to life.
 - _Problem and solution canvas preparation_ — orientation and canvas introduction, customer needs assessment, market segmentation, value proposition, competitive analysis, market entry strategy, market validation, regulatory and legal considerations.
 - _Customer profiling_ — review of market research, customer segmentation, customer profiling, persona development, validation and feedback, prioritisation and selection, communication and messaging.
 - _Competitor analysis_ — identifying competitors, competitor profiling, SWOT analysis, market positioning, customer feedback and reviews, pricing analysis, differentiation strategy, benchmarking and improvement.
 
-**Module 3 — Business Plan and Prototype Development Plan (9 hours)**
+**Module 3 — Business Plan and Prototype Development Plan (6 hours)**
 
 - _Business plan preparation_ — business plan framework, market analysis, product/service description, marketing and sales strategy, operations plan, financial projections, risk management.
 - _Prototype development plan preparation_ — prototype requirements analysis, technical specifications, development approach, development timeline, resource allocation, testing and quality assurance, iterative development and feedback loop, documentation and version control.
 
-**Module 4 — Prototype Development and Stakeholder Engagement (9 hours)**
+**Module 4 — Prototype Development and Stakeholder Engagement (6 hours)**
 
 - _Prototype development._
 - _Stakeholder engagement strategies_ — investors, partners, customers, advisors and mentors.
 
-## Lecture Plan (36 Hours)
+## Lecture Plan (24 Hours)
 
 ### Module 1 — Ideation, Innovation, Entrepreneurship and IPR
 
-| Lecture   | Topic                                                                                           |
-| --------- | ----------------------------------------------------------------------------------------------- |
-| Lecture-1 | What is ideation? Understanding innovation — types of innovation                                |
-| Lecture-2 | Frameworks for innovation                                                                       |
-| Lecture-3 | The entrepreneurial mindset                                                                     |
-| Lecture-4 | Starting a business — types of business entities, formation and statutory compliances           |
-| Lecture-5 | Resources for aspiring entrepreneurs — incubators, accelerators, government schemes and funding |
-| Lecture-6 | Introduction to IPR — patents, trademarks, copyrights and trade secrets                         |
-| Lecture-7 | Strategies for protecting intellectual property based on the type of innovation                 |
-| Lecture-8 | Role of IPR in securing funding and competitive advantage                                       |
-| Lecture-9 | Building a strong team — identifying roles, skill sets and team dynamics                        |
+| Lecture   | Topic                                                                                                                       |
+| --------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Lecture-1 | What is ideation? Understanding innovation and frameworks for innovation                                                    |
+| Lecture-2 | The entrepreneurial mindset                                                                                                 |
+| Lecture-3 | Starting a business — types of business entities, formation and statutory compliances; resources for aspiring entrepreneurs |
+| Lecture-4 | Introduction to IPR — patents, trademarks, copyrights and trade secrets                                                     |
+| Lecture-5 | Strategies for protecting intellectual property; role of IPR in securing funding and competitive advantage                  |
+| Lecture-6 | Building a strong team — identifying roles, skill sets and team dynamics                                                    |
 
 ### Module 2 — Problem Identification, Customers and Competitors
 
-| Lecture    | Topic                                                                                             |
-| ---------- | ------------------------------------------------------------------------------------------------- |
-| Lecture-10 | Identifying pain points and writing a problem statement; idea generation techniques               |
-| Lecture-11 | Developing and refining ideas; strategies for bringing an innovation to life                      |
-| Lecture-12 | Problem and solution canvas — introduction, customer needs assessment and market segmentation     |
-| Lecture-13 | Value proposition, competitive analysis and market entry strategy                                 |
-| Lecture-14 | Market validation; regulatory and legal considerations                                            |
-| Lecture-15 | Customer profiling — review of market research, customer segmentation and persona development     |
-| Lecture-16 | Validation and feedback, prioritisation and selection, communication and messaging                |
-| Lecture-17 | Competitor analysis — identifying and profiling competitors, SWOT analysis and market positioning |
-| Lecture-18 | Customer reviews, pricing analysis, differentiation strategy, benchmarking and improvement        |
+| Lecture    | Topic                                                                                                |
+| ---------- | ---------------------------------------------------------------------------------------------------- |
+| Lecture-7  | Identifying pain points and the problem statement; idea generation, developing and refining ideas    |
+| Lecture-8  | Problem and solution canvas — customer needs assessment, market segmentation and value proposition   |
+| Lecture-9  | Competitive analysis, market entry strategy, market validation; regulatory and legal considerations  |
+| Lecture-10 | Customer profiling — market research review, segmentation, profiling and persona development         |
+| Lecture-11 | Validation and feedback, prioritisation and selection, communication and messaging                   |
+| Lecture-12 | Competitor analysis — profiling, SWOT, market positioning, pricing, differentiation and benchmarking |
 
-> **First Series Examination** — after Lecture-18, covering Modules 1 and 2.
+> **First Series Examination** — after Lecture-12, covering Modules 1 and 2.
 
 ### Module 3 — Business Plan and Prototype Development Plan
 
-| Lecture    | Topic                                                                           |
-| ---------- | ------------------------------------------------------------------------------- |
-| Lecture-19 | Business plan framework; market analysis                                        |
-| Lecture-20 | Product/service description; marketing and sales strategy                       |
-| Lecture-21 | Operations plan                                                                 |
-| Lecture-22 | Financial projections                                                           |
-| Lecture-23 | Risk management; review of student business plans                               |
-| Lecture-24 | Prototype development plan — requirements analysis and technical specifications |
-| Lecture-25 | Development approach, development timeline and resource allocation              |
-| Lecture-26 | Testing and quality assurance; iterative development and the feedback loop      |
-| Lecture-27 | Documentation and version control                                               |
+| Lecture    | Topic                                                                                                  |
+| ---------- | ------------------------------------------------------------------------------------------------------ |
+| Lecture-13 | Business plan framework; market analysis; product/service description                                  |
+| Lecture-14 | Marketing and sales strategy; operations plan                                                          |
+| Lecture-15 | Financial projections and risk management                                                              |
+| Lecture-16 | Prototype development plan — requirements analysis and technical specifications                        |
+| Lecture-17 | Development approach, timeline and resource allocation                                                 |
+| Lecture-18 | Testing and quality assurance; iterative development, feedback loop, documentation and version control |
 
 ### Module 4 — Prototype Development and Stakeholder Engagement
 
-| Lecture    | Topic                                                           |
-| ---------- | --------------------------------------------------------------- |
-| Lecture-28 | Prototype development — from plan to a minimum viable prototype |
-| Lecture-29 | Prototype development — building, testing and iterating         |
-| Lecture-30 | Prototype development — review and feedback on team prototypes  |
-| Lecture-31 | Stakeholder engagement strategies — an overview                 |
-| Lecture-32 | Engaging investors — pitching and funding                       |
-| Lecture-33 | Engaging partners                                               |
-| Lecture-34 | Engaging customers                                              |
-| Lecture-35 | Engaging advisors and mentors                                   |
-| Lecture-36 | Revision of Modules 3 and 4                                     |
+| Lecture    | Topic                                                                              |
+| ---------- | ---------------------------------------------------------------------------------- |
+| Lecture-19 | Prototype development — from plan to a minimum viable prototype                    |
+| Lecture-20 | Prototype development — building, testing, iterating and reviewing team prototypes |
+| Lecture-21 | Stakeholder engagement strategies — overview; engaging investors                   |
+| Lecture-22 | Engaging partners and customers                                                    |
+| Lecture-23 | Engaging advisors and mentors                                                      |
+| Lecture-24 | Revision of Modules 3 and 4                                                        |
 
-> **Second Series Examination** — after Lecture-36, covering Modules 3 and 4.
+> **Second Series Examination** — after Lecture-24, covering Modules 3 and 4.
 
 ## Micro Project — Comprehensive Business Plan
 
