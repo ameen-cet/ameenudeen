@@ -34,4 +34,4 @@ The repository currently provides model code, checkpoints, inference and evaluat
 
 Code: [github.com/ameen-cet/spark](https://github.com/ameen-cet/spark)
 
-Checkpoints: [SPARK model weights (OneDrive)](https://indianinstituteofscience-my.sharepoint.com/:f:/g/personal/ameenudeenp_iisc_ac_in/IgBfUGJAghkPRZkYTeLLC2yLARJEn9jAF5c2mdodnD1xjY0?e=sJtxPo)
+Checkpoints: [SPARK model weights, with the frozen JASPER backbone they use (OneDrive)](https://indianinstituteofscience-my.sharepoint.com/:f:/g/personal/ameenudeenp_iisc_ac_in/IgBfUGJAghkPRZkYTeLLC2yLARJEn9jAF5c2mdodnD1xjY0?e=sJtxPo)
