@@ -33,3 +33,5 @@ Accuracy in % on the MMAU, MMAR and MMSU audio-reasoning benchmarks (greedy deco
 The repository currently provides model code, checkpoints, inference and evaluation scripts, and full evaluation logs; the training code and the SPARK-AQA training data will be released after the paper is accepted.
 
 Code: [github.com/ameen-cet/spark](https://github.com/ameen-cet/spark)
+
+Checkpoints: [JASPER and SPARK model weights (OneDrive)](https://indianinstituteofscience-my.sharepoint.com/:f:/g/personal/ameenudeenp_iisc_ac_in/IgBfUGJAghkPRZkYTeLLC2yLARJEn9jAF5c2mdodnD1xjY0?e=sJtxPo)
