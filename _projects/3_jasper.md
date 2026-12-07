@@ -36,5 +36,3 @@ Self-supervised learning for audio has grown along two separate tracks. Speech m
 **Authors:** Geeth George\*, Ameenudeen P E\*, Hrishikesh H Pillai, Sriram Ganapathy — LEAP Laboratory, Department of Electrical Engineering, Indian Institute of Science, Bangalore (\*equal contribution).
 
 Code: [github.com/ameen-cet/jasper](https://github.com/ameen-cet/jasper)
-
-Checkpoints: [JASPER and SPARK model weights (OneDrive)](https://indianinstituteofscience-my.sharepoint.com/:f:/g/personal/ameenudeenp_iisc_ac_in/IgBfUGJAghkPRZkYTeLLC2yLARJEn9jAF5c2mdodnD1xjY0?e=sJtxPo)
