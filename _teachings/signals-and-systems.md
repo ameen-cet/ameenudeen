@@ -56,63 +56,73 @@ Concept of the transfer function — frequency response, magnitude response and 
 
 ## Lecture Plan (36 Hours)
 
+{% assign ss = '/assets/pdf/signals-and-systems' | relative_url %}
+
+Slides are linked against each lecture. Where several lectures share one deck, the link opens at the page where that lecture starts. Tutorials, with worked solutions, are placed after the lectures they cover.
+
 ### Module 1 — Introduction to Signals and Systems
 
-| Lecture   | Topic                                                                                              |
-| --------- | -------------------------------------------------------------------------------------------------- |
-| Lecture-1 | Introduction to signals and systems; continuous-time and discrete-time signals; elementary signals |
-| Lecture-2 | Classification of signals — periodic/aperiodic, even/odd, energy/power, deterministic/random       |
-| Lecture-3 | Basic signal operations — time shifting, scaling, reversal, amplitude operations                   |
-| Lecture-4 | Continuous-time and discrete-time systems — representation; classification: memory and causality   |
-| Lecture-5 | Classification of systems: stability, linearity, time invariance and invertibility                 |
-| Lecture-6 | LTI systems and the impulse response; the convolution integral                                     |
-| Lecture-7 | The convolution sum; graphical and analytical evaluation                                           |
-| Lecture-8 | Properties of convolution; stability and causality of LTI systems                                  |
-| Lecture-9 | Problem solving — Module 1                                                                         |
+| Lecture        | Topic                                                                                              | Materials                                                                        |
+| -------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| Lecture-1      | Introduction to signals and systems; continuous-time and discrete-time signals; elementary signals | [Slides]({{ss}}/lecture-01.pdf)                                                  |
+| Lecture-2      | Classification of signals — periodic/aperiodic, even/odd, energy/power, deterministic/random       | [Slides]({{ss}}/lecture-02.pdf)                                                  |
+| Lecture-3      | Basic signal operations — time shifting, scaling, reversal, amplitude operations                   | [Slides]({{ss}}/lecture-03.pdf)                                                  |
+| **Tutorial-1** | Classification of signals, elementary signals and operations (Lectures 1–3)                        | [Questions]({{ss}}/tutorial-1.pdf), [Solutions]({{ss}}/tutorial-1-solutions.pdf) |
+| Lecture-4      | Continuous-time and discrete-time systems — representation; classification: memory and causality   | [Slides]({{ss}}/lecture-04.pdf)                                                  |
+| Lecture-5      | Classification of systems: stability, linearity, time invariance and invertibility                 | [Slides]({{ss}}/lecture-05.pdf)                                                  |
+| Lecture-6      | LTI systems and the impulse response; the convolution integral                                     | [Slides]({{ss}}/lecture-06.pdf)                                                  |
+| **Tutorial-2** | System properties, LTI systems and the convolution integral (Lectures 4–6)                         | [Questions]({{ss}}/tutorial-2.pdf), [Solutions]({{ss}}/tutorial-2-solutions.pdf) |
+| Lecture-7      | The convolution sum; graphical and analytical evaluation                                           | [Slides]({{ss}}/lecture-07.pdf)                                                  |
+| Lecture-8      | Properties of convolution; stability and causality of LTI systems                                  | [Slides]({{ss}}/lecture-08.pdf)                                                  |
+| Lecture-9      | Problem solving — Module 1                                                                         | [Slides]({{ss}}/lecture-09.pdf)                                                  |
+| **Tutorial-3** | Convolution sum, properties of LTI systems and Module 1 revision (Lectures 7–9)                    | [Questions]({{ss}}/tutorial-3.pdf), [Solutions]({{ss}}/tutorial-3-solutions.pdf) |
 
 ### Module 2 — Frequency Domain Representation of Continuous-Time Signals
 
-| Lecture    | Topic                                                                                          |
-| ---------- | ---------------------------------------------------------------------------------------------- |
-| Lecture-10 | Continuous-time Fourier series — exponential Fourier series representation of periodic signals |
-| Lecture-11 | Fourier series coefficients of standard periodic signals; line spectrum                        |
-| Lecture-12 | Continuous-time Fourier transform — from Fourier series to Fourier transform; convergence      |
-| Lecture-13 | Gibbs phenomenon; Fourier transform of standard signals                                        |
-| Lecture-14 | Properties of the continuous-time Fourier transform                                            |
-| Lecture-15 | Inverse Fourier transform; problems using properties                                           |
-| Lecture-16 | Bilateral Laplace transform; concept of the region of convergence (ROC)                        |
-| Lecture-17 | Relation of the Laplace transform to the Fourier transform; problem solving                    |
-| Lecture-18 | Revision of Modules 1 and 2                                                                    |
+| Lecture        | Topic                                                                                          | Materials                                                                        |
+| -------------- | ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| Lecture-10     | Continuous-time Fourier series — exponential Fourier series representation of periodic signals | [Slides]({{ss}}/lecture-10-11.pdf#page=3)                                        |
+| Lecture-11     | Fourier series coefficients of standard periodic signals; line spectrum                        | [Slides]({{ss}}/lecture-10-11.pdf#page=42)                                       |
+| Lecture-12     | Continuous-time Fourier transform — from Fourier series to Fourier transform; convergence      | [Slides]({{ss}}/lecture-12-15.pdf#page=3)                                        |
+| Lecture-13     | Gibbs phenomenon; Fourier transform of standard signals                                        | [Slides]({{ss}}/lecture-12-15.pdf#page=25)                                       |
+| Lecture-14     | Properties of the continuous-time Fourier transform                                            | [Slides]({{ss}}/lecture-12-15.pdf#page=48)                                       |
+| Lecture-15     | Inverse Fourier transform; problems using properties                                           | [Slides]({{ss}}/lecture-12-15.pdf#page=73)                                       |
+| Lecture-16     | Bilateral Laplace transform; concept of the region of convergence (ROC)                        | [Slides]({{ss}}/lecture-16-18.pdf#page=3)                                        |
+| Lecture-17     | Relation of the Laplace transform to the Fourier transform; problem solving                    | [Slides]({{ss}}/lecture-16-18.pdf#page=31)                                       |
+| Lecture-18     | Revision of Modules 1 and 2                                                                    | [Slides]({{ss}}/lecture-16-18.pdf#page=77)                                       |
+| **Tutorial-4** | Fourier series, Fourier transform and Laplace transform (Lectures 10–18)                       | [Questions]({{ss}}/tutorial-4.pdf), [Solutions]({{ss}}/tutorial-4-solutions.pdf) |
 
 > **First Series Examination** — after Lecture-18, covering Modules 1 and 2.
 
 ### Module 3 — Sampling and Frequency Domain Representation of Discrete-Time Signals
 
-| Lecture    | Topic                                                                                                   |
-| ---------- | ------------------------------------------------------------------------------------------------------- |
-| Lecture-19 | Conversion of a continuous-time signal to a discrete-time signal; sampling theorem for low-pass signals |
-| Lecture-20 | Nyquist criterion and aliasing; reconstruction of the signal                                            |
-| Lecture-21 | Discrete-time Fourier series for discrete periodic signals                                              |
-| Lecture-22 | Discrete-time Fourier transform (DTFT) — definition and convergence condition                           |
-| Lecture-23 | DTFT of standard signals; properties of the DTFT                                                        |
-| Lecture-24 | Inverse DTFT; problem solving                                                                           |
-| Lecture-25 | Z transform — definition and region of convergence                                                      |
-| Lecture-26 | Properties of the Z transform; relation between the DTFT and the Z transform                            |
-| Lecture-27 | Inverse Z transform — partial fractions, power series and residue methods                               |
+| Lecture        | Topic                                                                                                   | Materials                                                                        |
+| -------------- | ------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| Lecture-19     | Conversion of a continuous-time signal to a discrete-time signal; sampling theorem for low-pass signals | [Slides]({{ss}}/lecture-19-20.pdf#page=3)                                        |
+| Lecture-20     | Nyquist criterion and aliasing; reconstruction of the signal                                            | [Slides]({{ss}}/lecture-19-20.pdf#page=41)                                       |
+| Lecture-21     | Discrete-time Fourier series for discrete periodic signals                                              | [Slides]({{ss}}/lecture-21-24.pdf#page=3)                                        |
+| Lecture-22     | Discrete-time Fourier transform (DTFT) — definition and convergence condition                           | [Slides]({{ss}}/lecture-21-24.pdf#page=34)                                       |
+| Lecture-23     | DTFT of standard signals; properties of the DTFT                                                        | [Slides]({{ss}}/lecture-21-24.pdf#page=54)                                       |
+| Lecture-24     | Inverse DTFT; problem solving                                                                           | [Slides]({{ss}}/lecture-21-24.pdf#page=82)                                       |
+| Lecture-25     | Z transform — definition and region of convergence                                                      | [Slides]({{ss}}/lecture-25-27.pdf#page=4)                                        |
+| Lecture-26     | Properties of the Z transform; relation between the DTFT and the Z transform                            | [Slides]({{ss}}/lecture-25-27.pdf#page=31)                                       |
+| Lecture-27     | Inverse Z transform — partial fractions, power series and residue methods                               | [Slides]({{ss}}/lecture-25-27.pdf#page=56)                                       |
+| **Tutorial-5** | Sampling, DTFS, DTFT and the Z transform (Lectures 19–27)                                               | [Questions]({{ss}}/tutorial-5.pdf), [Solutions]({{ss}}/tutorial-5-solutions.pdf) |
 
 ### Module 4 — Analysis of LTI Systems Using Transforms
 
-| Lecture    | Topic                                                                                             |
-| ---------- | ------------------------------------------------------------------------------------------------- |
-| Lecture-28 | Concept of the transfer function; frequency response — magnitude and phase response               |
-| Lecture-29 | Analysis of continuous-time LTI systems using the Laplace transform — differential equations      |
-| Lecture-30 | Continuous-time LTI systems — stability and causality from the transfer function and ROC          |
-| Lecture-31 | Analysis of continuous-time LTI systems using the Fourier transform                               |
-| Lecture-32 | Analysis of discrete-time LTI systems using the Z transform — difference equations                |
-| Lecture-33 | Stability and causality of discrete-time LTI systems using the Z transform                        |
-| Lecture-34 | Analysis of discrete-time LTI systems using the DTFT; frequency response of discrete-time systems |
-| Lecture-35 | Problem solving — Module 4                                                                        |
-| Lecture-36 | Revision of Modules 3 and 4                                                                       |
+| Lecture        | Topic                                                                                             | Materials                                                                        |
+| -------------- | ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| Lecture-28     | Concept of the transfer function; frequency response — magnitude and phase response               | [Slides]({{ss}}/lecture-28-31.pdf#page=3)                                        |
+| Lecture-29     | Analysis of continuous-time LTI systems using the Laplace transform — differential equations      | [Slides]({{ss}}/lecture-28-31.pdf#page=33)                                       |
+| Lecture-30     | Continuous-time LTI systems — stability and causality from the transfer function and ROC          | [Slides]({{ss}}/lecture-28-31.pdf#page=57)                                       |
+| Lecture-31     | Analysis of continuous-time LTI systems using the Fourier transform                               | [Slides]({{ss}}/lecture-28-31.pdf#page=78)                                       |
+| Lecture-32     | Analysis of discrete-time LTI systems using the Z transform — difference equations                | [Slides]({{ss}}/lecture-32-34.pdf#page=4)                                        |
+| Lecture-33     | Stability and causality of discrete-time LTI systems using the Z transform                        | [Slides]({{ss}}/lecture-32-34.pdf#page=35)                                       |
+| Lecture-34     | Analysis of discrete-time LTI systems using the DTFT; frequency response of discrete-time systems | [Slides]({{ss}}/lecture-32-34.pdf#page=60)                                       |
+| Lecture-35     | Problem solving — Module 4                                                                        | [Slides]({{ss}}/lecture-35-36.pdf#page=3)                                        |
+| Lecture-36     | Revision of Modules 3 and 4                                                                       | [Slides]({{ss}}/lecture-35-36.pdf#page=64)                                       |
+| **Tutorial-6** | Analysis of LTI systems using transforms (Lectures 28–36)                                         | [Questions]({{ss}}/tutorial-6.pdf), [Solutions]({{ss}}/tutorial-6-solutions.pdf) |
 
 > **Second Series Examination** — after Lecture-36, covering Modules 3 and 4.
 
